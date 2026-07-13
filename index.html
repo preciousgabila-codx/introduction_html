@@ -9,7 +9,7 @@
     <h1>My First Web page</h1><!-- This is the main heading -->
     <h2>Welcome to my web page</h2>
     <p>This is my first paragraph.</p>
-    <!--<img src="/image/photo_2025-11-04_10-58-44.jpg" alt="okarun en mode meme turbo 100km">-->
+    <img src="/image/photo_2025-11-04_10-58-44.jpg" alt="okarun en mode meme turbo 100km" width="500" height="300">
     <p><strong>important</strong></p>
     <p>This is <em>emphasized</em> text.</p>
     <p>This is <mark>highlighted</mark> text.</p>
@@ -25,5 +25,62 @@
         <li>Third item</li>
         <li>Fourth item</li>
     </ol>
+    <a href="personal_info.html">Personal Information</a><br>
+    <a href="product_adv.html">Product Advertisement</a><br>
+    <a href="restaurant_menu.html">Restaurant Menu</a><br>
+    <table>
+        <thead>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Number</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Gabila Precious Alomata</td>
+                <td>20</td> 
+                <td>+234 903 123 4567</td>
+            </tr>
+            <tr>
+                <td>John Doe</td>
+                <td>25</td>
+                <td>+234 901 234 5678</td>
+            </tr>
+            <tr>
+                <td>Jane Smith</td>
+                <td>30</td>
+                <td>+234 902 345 6789</td>        
+        </tbody>
+    </table>
+    <form action="submit">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name e.g Gabilamaru" required><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email e.g gabilamaru@gmail.com"><br><br>
+        <label for="number">Number:</label>
+        <input type="number" id="number" name="number" placeholder="Enter your number e.g +237 654452555"><br><br>
+        <label for="subscribe">Subscribe:</label>
+        <input type="checkbox" id="subscriibe" name="subscribe"><br><br>
+        <label for="decription">Description:</label>
+        <textarea id="description" name="description" rows="4" cols="50" placeholder="Enter your description here..."></textarea><br><br>
+        <label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">   
+        <label for="female">Female</label>
+        <label for="others">Other</label>
+        <input type="radio" id="others" name="gender" value="others"><br><br>
+        <label for="Country">Country:</label>
+        <select name="countries" id="country"><br><br>
+            <option value="Nigeria">Nigeria</option>
+            <option value="Ghana">Ghana</option>
+            <option value="Cameroon">Cameroon</option>
+            <option value="Canada">Canada</option>
+        </select><br><br>
+        <label>Fee</labeel>
+        <input type="radio" name="plan" value="free">
+        <label>Pro</label>
+        <input type="radio" name="plan" value="pro"><br><br>
+        <input type="submit" value="submit"><br><br>
+    </form>
 </body>
 </html>
